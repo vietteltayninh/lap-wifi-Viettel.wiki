@@ -1,4 +1,4 @@
-Ưu đãi https://vietteltayninh.vn/viettel-tay-ninh/lap-wifi-viettel/[Lắp wifi Viettel] Tây Ninh năm 2018 giá chỉ từ 165.000đ/ tháng => Miễn phí lắp đặt 100%. Trang bị modem wifi và lắp đặt miễn phí khi tham gia đóng cước trước. Chương trình áp dụng cho mọi khách hàng hòa mạng mới.
+Ưu đãi [Lắp wifi Viettel](https://vietteltayninh.vn/viettel-tay-ninh/lap-wifi-viettel/) Tây Ninh năm 2018 giá chỉ từ 165.000đ/ tháng => Miễn phí lắp đặt 100%. Trang bị modem wifi và lắp đặt miễn phí khi tham gia đóng cước trước. Chương trình áp dụng cho mọi khách hàng hòa mạng mới.
 
 ĐẶT BIỆT MIỄN PHÍ LẮP ĐẶT 100%.
 Chương trình ưu đãi có giới hạn hãy lắp mạng Viettel Tây Ninh
@@ -54,6 +54,6 @@ Tạo điều kiện cho bà con trải nghiệm chất lượng dịch vụ tru
 Khách hàng chuẩn bị các khoản phí để làm thủ tục và nộp khi ký hộp đồng.
 
 
-⇒ Liên hệ tổng đài https://vietteltayninh.vn/[Lắp wifi Viettel]
+⇒ Liên hệ tổng đài [Lắp wifi Viettel](https://vietteltayninh.vn/)
 
 Website: https://vietteltayninh.vn
